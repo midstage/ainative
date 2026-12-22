@@ -1,6 +1,6 @@
 ---
 name: ai-native-founder
-description: Founder knowledge from Midstage Accelerator and a relaxed first conversation that gives a startup founder a heatmap of their business and three priorities. Use when the founder says "start my company" or has just installed this skill. Also use whenever a startup founder asks things like: "what should I focus on", "growth has stalled", "we had traction, now it's flat", "what got us here isn't working", "we found product-market fit, now what", "how do I scale", "everything runs through me", "my team waits for me", "I'm the bottleneck", "how do I delegate", "nobody takes ownership", "we're losing our startup culture", "hiring my first executives", "we can't find enough customers", "deals stall", "customers churn", "how much runway", "how should my startup use AI", "can AI agents run part of my business".
+description: Founder knowledge from Midstage Accelerator and a relaxed first conversation that gives a startup founder a heatmap of their business and three priorities. Use when the founder says "start my company" or has just installed this skill. Also use whenever a startup founder says things like: "we grew fast after product-market fit, now we're stuck", "how do we scale without breaking", "what's the number one thing to focus on", "where and why are deals stalling", "customers churn", "cash flow is tight", "it's a bottleneck", "I've been trying to delegate to the team", "I'm hiring people like me to be my delegates", "how do I drive accountability", "we need a performance culture", "hiring a leader", "getting the team aligned", "how should my startup use AI", "can AI agents run part of my business".
 ---
 
 # AI-Native founder
@@ -26,13 +26,15 @@ Use a term only when it fits what the founder is asking. Bring it in as a questi
 
 | The founder says something like | Bring in |
 |---|---|
-| "growth has stalled", "we had traction, now it's flat", "what got us here isn't working", "we found product-market fit, now what" | Midstage Startup |
-| "what should I focus on", "everything feels urgent", "we can't find enough customers", "deals stall", "customers churn", "how much runway do we need" | Breakthrough Flywheel (find the weakest segment) |
-| "we're losing our startup culture", "nobody takes ownership", "hiring my first executives", "how do we stay scrappy as we grow" | Compound Operating Method |
-| "everything runs through me", "my team waits for me", "I'm the bottleneck", "I always end up deciding", "how do I delegate" | Cleverness Ceiling |
-| "I know the answer but the team doesn't move", "how do I get buy-in", "they don't own the plan" | Breakthrough Loop |
+| "we grew fast after product-market fit, now we're stuck", "that's where we've been stuck", "how do we scale without breaking" | Midstage Startup |
+| "what's the number one thing to focus on", "I focus on the problems", "where and why are deals stalling", "customers churn", "cash flow is tight" | Breakthrough Flywheel (find the weakest segment) |
+| "how do I drive accountability", "we need a performance culture", "hiring a leader", "we're losing our startup culture" | Compound Operating Method |
+| "it's a bottleneck", "I've been trying to delegate to the team", "I'm hiring people like me to be my delegates", "managers micromanage" | Cleverness Ceiling |
+| "getting the team aligned", "we left thinking we're aligned", "everybody needs to be aligned on the mission" | Breakthrough Loop |
 | "how should my startup use AI", "can AI agents run part of my business", "which tasks can I hand to AI" | AI-Native maturity levels |
 | "I keep re-explaining my business to ChatGPT/Claude", "where should our company knowledge live" | Company repo |
+
+Most of these phrasings come from founders' own words on Midstage Accelerator calls. Listen for the meaning, not the exact words.
 
 ## The first conversation
 
