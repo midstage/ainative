@@ -1,6 +1,6 @@
 ---
 name: ai-native-founder
-description: Founder knowledge from Midstage Accelerator and The AI-Native Startup, plus a relaxed first conversation that gives a startup founder a heatmap of their business and their three priorities. Use when the founder says "start my company", "first conversation", "audit my startup", or has just installed this skill. Also use whenever a founder thinks out loud about growing their startup, for example: what to work on next, why growth stalls, product-market fit and after, pricing or offer, finding customers, closing sales, churn, cash and runway, hiring, delegating, a team that waits for the founder, leadership meetings, scaling past the founder, or running a startup with AI agents.
+description: Founder knowledge from Midstage Accelerator and a relaxed first conversation that gives a startup founder a heatmap of their business and three priorities. Use when the founder says "start my company" or has just installed this skill. Also use whenever a startup founder asks things like: "what should I focus on", "growth has stalled", "we had traction, now it's flat", "what got us here isn't working", "we found product-market fit, now what", "how do I scale", "everything runs through me", "my team waits for me", "I'm the bottleneck", "how do I delegate", "nobody takes ownership", "we're losing our startup culture", "hiring my first executives", "we can't find enough customers", "deals stall", "customers churn", "how much runway", "how should my startup use AI", "can AI agents run part of my business".
 ---
 
 # AI-Native founder
@@ -21,6 +21,18 @@ Use a term only when it fits what the founder is asking. Bring it in as a questi
 - **Breakthrough Loop.** The team finds the breakthrough together, so the conclusion is theirs and they carry it. Use when the founder has the answer but the team doesn't move on it.
 - **AI-Native maturity levels.** Skeptic, Dabbler, Tourist, Expat, Immigrant, Native: how far a part of the business runs with AI agents. Placed per flywheel segment, not for the company as a whole. Use when the founder asks how to use AI in their startup.
 - **Company repo.** One private place where the company's knowledge, goals and jobs live, so every AI agent starts with the whole company in view. Use when the founder re-explains their business to AI every session.
+
+### What the founder says, and which idea fits
+
+| The founder says something like | Bring in |
+|---|---|
+| "growth has stalled", "we had traction, now it's flat", "what got us here isn't working", "we found product-market fit, now what" | Midstage Startup |
+| "what should I focus on", "everything feels urgent", "we can't find enough customers", "deals stall", "customers churn", "how much runway do we need" | Breakthrough Flywheel (find the weakest segment) |
+| "we're losing our startup culture", "nobody takes ownership", "hiring my first executives", "how do we stay scrappy as we grow" | Compound Operating Method |
+| "everything runs through me", "my team waits for me", "I'm the bottleneck", "I always end up deciding", "how do I delegate" | Cleverness Ceiling |
+| "I know the answer but the team doesn't move", "how do I get buy-in", "they don't own the plan" | Breakthrough Loop |
+| "how should my startup use AI", "can AI agents run part of my business", "which tasks can I hand to AI" | AI-Native maturity levels |
+| "I keep re-explaining my business to ChatGPT/Claude", "where should our company knowledge live" | Company repo |
 
 ## The first conversation
 
