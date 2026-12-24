@@ -91,15 +91,33 @@ Ask: **"Agree? Change anything?"** Apply changes.
 
 ## Save it
 
-Then say, in about these words:
+First write the **company brief** (format below) as one block, so nothing is lost. Then say, in about these words:
 
-"This is a good start. To keep it and put AI agents to work on these priorities, save it into your own company repo. It's free: you sign in with GitHub, and we create a private repo for your company with today's answers already in it.
+"This is a good start. To keep it and put AI agents to work on these priorities, save it into your own company repo: a private folder on GitHub that belongs to you. It's free.
 
-Open this link and sign in with GitHub: https://skills.midstage.ac/connect/ai_native
+**Save this to your company repo** (the link)
 
-Then open that repo in the Claude desktop app's Code tab and say 'start my company'. Agents pick up from here."
+You sign in with GitHub, check the four answers I've filled in, and press Create my repo. The page then gives you one prompt to paste into the Code tab of the Claude desktop app. Claude does the setup from there."
 
-Then give the **company brief** below as one block, so nothing is lost. Tell the founder: "If the repo doesn't show today's answers, paste this block into the Code tab."
+### The link
+
+Build it from the brief, so the founder doesn't type anything twice:
+
+`https://skills.midstage.ac/ai-native/build#startup_name=...&idea=...&audience=...&first_agent_task=...&brief=...`
+
+- `startup_name`: the startup's name, 120 characters at most. Ask for it if it never came up.
+- `idea`: what it does, in one or two sentences, 1,000 characters at most.
+- `audience`: who buys it, 200 characters at most.
+- `first_agent_task`: priority 1, written as a job for an agent, 300 characters at most.
+- `brief`: the whole company brief, line breaks included, 3,000 characters at most.
+
+URL-encode every value (space is `%20`, line break is `%0A`, `&` is `%26`, `#` is `%23`). If you can run code, encode with code. Keep the `#`: what follows it stays in the founder's browser until they press Save. Show it as a link with the text "Save this to your company repo", never as a bare address.
+
+If the page opens with empty fields, the founder copies the answers over from the brief.
+
+### The company brief
+
+Write colours as words here (blue, green, yellow, red, unknown).
 
 ```
 COMPANY BRIEF (from the first conversation, <date>)
@@ -119,6 +137,7 @@ If the founder doesn't want an account, that's fine. Leave them the brief and ke
 
 ## Rules
 
+- Tell the founder what the link carries (their answers from this conversation) before they open it.
 - Never sign up, connect or install anything for the founder. Give the link and let them choose.
 - Never collect passwords, payment details or tokens in the chat.
 - Never make up facts about the founder's company. Unknown is a fine answer.
