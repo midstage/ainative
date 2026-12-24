@@ -6,7 +6,7 @@ Skills that help you run your startup with AI agents. They set up a repo that ho
 
 **With one sentence.** Paste this into your agent. No command line needed:
 
-> Install the AI-Native skills from https://theainativestartup.com/skills/llms.txt
+> I'm a founder. Read https://theainativestartup.com/skills/llms.txt, install the AI-Native founder skill, and have the first conversation with me about my startup.
 
 Or open https://theainativestartup.com/skills and use the Copy prompt, Add to Claude or Add to ChatGPT button.
 
@@ -26,6 +26,7 @@ You need a GitHub account (the skills set up a private repo for your company the
 
 | Skill | What it does |
 |---|---|
+| `ai-native-founder` | Start here. A relaxed first conversation about your startup that ends with a heatmap, three priorities and a link to save them into your own company repo. |
 | `start-company-repo` | Creates your private company repo from the AI-Native Startup Template. |
 | `flywheel-interview` | Interviews you, one question at a time, and writes your answers into the repo. About 10 minutes for the short path. |
 | `strategy-interview` | Interviews you about purpose, goals and this quarter, and writes your strategy page. About 10 minutes for the essentials. |
